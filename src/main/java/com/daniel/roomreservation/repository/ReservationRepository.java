@@ -1,4 +1,9 @@
 package com.daniel.roomreservation.repository;
 
-public interface ReservationRepository {
+import com.daniel.roomreservation.model.Reservation;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import java.util.List;
+
+public interface ReservationRepository extends JpaRepository<Reservation, Integer> {
 }
