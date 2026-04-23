@@ -1,6 +1,4 @@
-# Examen Práctico de Repaso: Sistema de Reservas de Salas
-
-Este examen es un poco más completo para ayudarte a practicar DTOs, validaciones con `if`, manejo correcto del Service y consultas personalizadas (Query Methods) en el Repository.
+# Sistema de Reservas de Salas
 
 ---
 
